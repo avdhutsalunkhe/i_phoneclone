@@ -28,7 +28,7 @@ const Hero = () => {
     <section className='w-full h-[60%] bg-black relative'>
       <div className="w-full h-[60%] flex-center flex-col mt-3">
       <p id="hero" className='hero-title'>
-          iPhone 17 Pro
+          iPhone 16 Pro
         </p>
         <div className="md:w-10/12 w-9/12 pt-1 mt-1">
         <video
