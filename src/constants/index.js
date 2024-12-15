@@ -7,16 +7,20 @@ import {
 	highlightThirdVideo,
 	whiteImg,
 	yellowImg,
-  } from "../utils";
+} from "../utils";
   
   export const navLists = ["Store", "Mac", "iPhone", "Support"];
+  import { sliderImage1, sliderImage2, sliderImage3, sliderImage4 } from "../utils";
+  export const images = [sliderImage1, sliderImage2, sliderImage3, sliderImage4];
+
   
-  export const hightlightsSlides = [
+  // src/constants/index.js
+export const hightlightsSlides = [
 	{
 	  id: 1,
 	  textLists: [
 		"Enter A17 Pro.",
-		"Game‑changing chip.",
+		"Game-changing chip.",
 		"Groundbreaking performance.",
 	  ],
 	  video: highlightFirstVideo,
@@ -46,33 +50,39 @@ import {
 	},
   ];
   
+  
   export const models = [
 	{
 	  id: 1,
-	  title: "iPhone 15 Pro in Natural Titanium",
-	  color: ["#8F8A81", "#ffe7b9", "#6f6c64"],
+	  title: "iPhone 16 Pro Max in  Titanium Gray",
+	  color: ["#8F8A81", "#d3d1cd", "#6f6c64"],
 	  img: yellowImg,
 	},
 	{
 	  id: 2,
-	  title: "iPhone 15 Pro in Blue Titanium",
-	  color: ["#53596E", "#6395ff", "#21242e"],
-	  img: blueImg,
+	  title: "iPhone 16 Pro in Titanium Black",
+	  color: ["#181919", "#181919", "#21242e"],
+	  img: blackImg,
 	},
 	{
 	  id: 3,
-	  title: "iPhone 15 Pro in White Titanium",
-	  color: ["#C9C8C2", "#ffffff", "#C9C8C2"],
+	  title: "iPhone 15 Pro in  Titanium Gold",
+	  color: ["#C9C8C2", "#B59B6E", "#C9C8C2"],
 	  img: whiteImg,
 	},
 	{
-	  id: 4,
-	  title: "iPhone 15 Pro in Black Titanium",
-	  color: ["#454749", "#3b3b3b", "#181819"],
-	  img: blackImg,
+		id: 4,
+		title: "iPhone 16 Pro max in  Titanium White",
+		color: ["#C9C8C2", "#ffffff", "#C9C8C2"],
+		img: whiteImg,
+	  },
+	{
+	  id: 5,
+	  title: "iPhone 15 Pro in  Titanium Blue",
+	  color: ["#454749", "#959086", "#181819"],
+	  img: blueImg,
 	},
   ];
-  
   export const sizes = [
 	{ label: '6.1"', value: "small" },
 	{ label: '6.7"', value: "large" },
@@ -85,3 +95,4 @@ import {
 	"Legal",
 	"Site Map",
   ];
+  

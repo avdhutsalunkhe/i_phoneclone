@@ -1,6 +1,18 @@
 import hero from "/assets/images/hero.jpeg";
 
 export const heroImg = hero;
+import slider1 from "/assets/images/sliderImg1.jpg";
+import slider2 from "/assets/images/sliderImg2.jpg";
+import slider3 from "/assets/images/sliderImg3.jpg";
+import slider4 from "/assets/images/sliderImg4.jpg";
+
+
+// Exporting Slider Images and AI Image
+export const sliderImage1 = slider1;
+export const sliderImage2 = slider2;
+export const sliderImage3 = slider3;
+export const sliderImage4 = slider4;
+
 
 import hmv from "/assets/videos/hero.mp4";
 import smallmv from "/assets/videos/smallHero.mp4";
@@ -29,6 +41,7 @@ import explore2 from "/assets/images/explore2.jpg";
 import chip from "/assets/images/chip.jpeg";
 import frame from "/assets/images/frame.png";
 
+
 export const heroVideo = hmv;
 export const smallHeroVideo = smallmv;
 export const highlightFirstVideo = highlightFirstmv;
@@ -46,6 +59,7 @@ export const rightImg = right;
 export const replayImg = replay;
 export const playImg = play;
 export const pauseImg = pause;
+
 
 export const yellowImg = yellow;
 export const blueImg = blue;
