@@ -1,5 +1,5 @@
 import Navbar from './components/Navbar';
-import Hero from './components/Hero';
+import Advt from './components/advt.jsx';
 import Highlights from './components/Highlights';
 import Model from './components/Model.jsx';
 import Features from './components/Features';
@@ -11,7 +11,7 @@ const App = () => {
   return (
     <main className="bg-black">
       <Navbar />
-      <Hero />
+      < Advt />
       <Highlights />
       <Model />
       <Features />
